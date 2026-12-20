@@ -1,6 +1,6 @@
 # DCDA 30833 — Creative Coding for the Humanities
 
-**[Your Name]**
+**Test Student** — instructor's test copy of the DCDA 30833 template (not a real student).
 
 This repository holds all my work for DCDA 30833: Creative Coding for the
 Humanities — every lab, project, and the final portfolio, in one place.
